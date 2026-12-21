@@ -122,7 +122,11 @@
   .nav-cta{font-family:var(--mono-font);font-size:13px;letter-spacing:.05em;color:var(--rose-deep);
     border:1px solid var(--line);border-radius:7px;padding:9px 16px;transition:border-color .2s,background .2s}
   .nav-cta:hover{border-color:var(--rose);background:var(--rose-wash)}
-  @media(max-width:760px){.nav-links a:not(.nav-cta){display:none}}
+  @media(max-width:760px){
+    .nav-links a:not(.nav-cta){display:none}
+    .nav .brand-long,.nav .brand small{display:none}
+    .nav-cta{white-space:nowrap}
+  }
 
   /* ---------- hero ---------- */
   .hero{padding:84px 0 94px;border-bottom:1px solid var(--line)}
@@ -335,7 +339,7 @@
   <div class="wrap nav-inner">
     <a href="#top" class="brand">
       <img src="assets/logo-mark.png" class="logo-img" alt="オデンガ・テクノロジーズ ロゴ">
-      オデンガ・テクノロジーズ<small>ODENGA&nbsp;TECH</small>
+      <span>オデンガ<span class="brand-long">・テクノロジーズ</span></span><small>ODENGA&nbsp;TECH</small>
     </a>
     <nav class="nav-links">
       <a href="#service">サービス</a>
