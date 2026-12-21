@@ -196,6 +196,32 @@
   .dom-row p{color:var(--muted);font-size:1rem}
   @media(max-width:720px){.dom-row{grid-template-columns:48px 1fr;gap:14px}.dom-row p{grid-column:1/-1;padding-left:62px}}
 
+  /* ---------- cases ---------- */
+  .case{border:1px solid var(--line);border-radius:8px;padding:clamp(24px,4vw,44px);background:var(--paper)}
+  .case-meta{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:baseline;font-family:var(--mono-font);font-size:13px;letter-spacing:.08em;color:var(--muted)}
+  .case-meta .code{color:var(--rose-deep)}
+  .case h3{font-family:var(--disp-font);font-weight:900;font-size:clamp(1.5rem,3.2vw,2.1rem);line-height:1.35;margin:14px 0 12px}
+  .case-lead{color:var(--muted);font-size:1.04rem;max-width:44em}
+  .case-role{margin-top:18px;font-size:.98rem}
+  .case-role b{font-family:var(--mono-font);font-weight:500;font-size:12px;letter-spacing:.12em;color:var(--rose-deep);margin-right:10px}
+  .ba{margin-top:30px;border-top:1px solid var(--line)}
+  .ba-head,.ba-row{display:grid;grid-template-columns:1fr 32px 1fr;gap:14px;align-items:baseline;padding:16px 4px;border-bottom:1px solid var(--line)}
+  .ba-head{font-family:var(--mono-font);font-size:12px;letter-spacing:.14em;color:var(--muted);padding-top:14px;padding-bottom:10px}
+  .ba-row .before{color:var(--muted)}
+  .ba-row .arrow{color:var(--rose-deep);text-align:center;font-family:var(--mono-font)}
+  .ba-row .after{font-weight:500}
+  .case-built{margin-top:28px}
+  .case-built .label{font-family:var(--mono-font);font-size:12px;letter-spacing:.14em;color:var(--rose-deep)}
+  .case-tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:10px;padding:0;list-style:none}
+  .case-tags li{border:1px solid var(--line);border-radius:999px;padding:5px 14px;font-size:.92rem}
+  .case-result{margin-top:26px;padding-top:20px;border-top:1px solid var(--line);font-size:1rem}
+  .case-result b{font-family:var(--mono-font);font-weight:500;font-size:12px;letter-spacing:.12em;color:var(--rose-deep);margin-right:10px}
+  @media(max-width:720px){
+    .ba-head{display:none}
+    .ba-row{grid-template-columns:1fr;gap:4px}
+    .ba-row .arrow{text-align:left}
+  }
+
   /* ---------- trends ---------- */
   #trends{background:var(--panel);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
   .trend-tabs{display:flex;gap:0;margin-bottom:32px;border-bottom:1px solid var(--line)}
@@ -315,6 +341,7 @@
       <a href="#service">サービス</a>
       <a href="#strength">強み</a>
       <a href="#domain">対応領域</a>
+      <a href="#cases">事例</a>
       <a href="#trends">トレンド</a>
       <a href="#notes">ノート</a>
       <a href="#about">代表・概要</a>
@@ -469,6 +496,40 @@
         <p>熱処理・金属流通・HRプラットフォームなど。業務フロー可視化、ERP移行計画、補助金申請支援など多領域で実績。</p>
       </div>
     </div>
+  </div>
+</section>
+
+<!-- ============ CASES ============ -->
+<section id="cases">
+  <div class="wrap">
+    <div class="sec-head reveal">
+      <span class="eyebrow">CASE STUDIES</span>
+      <h2>導入事例</h2>
+      <p>実際にお手伝いした案件から。守秘のため、社名は伏せて業種で記載しています。</p>
+    </div>
+    <article class="case reveal">
+      <div class="case-meta"><span class="code">CASE 01</span><span>専門商社（卸・加工）</span></div>
+      <h3>紙とExcelの社用車管理を、ひとつのアプリに。</h3>
+      <p class="case-lead">給油明細、走行距離と燃費、部品交換の時期、自賠責保険。紙とExcelに散らばっていた社用車の管理をアプリにまとめ、確認・催促・転記の手間をなくしました。</p>
+      <p class="case-role"><b>ROLE</b>デジタル化推進（業務アプリ開発を含む）／各種コンサルティング</p>
+      <div class="ba" role="table" aria-label="導入前と導入後">
+        <div class="ba-head" role="row"><span role="columnheader">BEFORE</span><span></span><span role="columnheader">AFTER</span></div>
+        <div class="ba-row" role="row"><span class="before" role="cell">やり取りはすべて紙とExcel</span><span class="arrow" aria-hidden="true">→</span><span class="after" role="cell">アプリ内で一元管理</span></div>
+        <div class="ba-row" role="row"><span class="before" role="cell">誰が未回答か、聞いて回らないとわからない</span><span class="arrow" aria-hidden="true">→</span><span class="after" role="cell">回答状況をひと目で確認。催促メールも自動送信</span></div>
+        <div class="ba-row" role="row"><span class="before" role="cell">別のExcelへの転記作業が多い</span><span class="arrow" aria-hidden="true">→</span><span class="after" role="cell">転記していた関連業務もアプリに取り込み</span></div>
+        <div class="ba-row" role="row"><span class="before" role="cell">証憑は写真やPDFでばらばらに保管</span><span class="arrow" aria-hidden="true">→</span><span class="after" role="cell">電子帳簿保存法に対応した形で保存</span></div>
+      </div>
+      <div class="case-built">
+        <span class="label">BUILT</span>
+        <ul class="case-tags">
+          <li>給油明細の管理</li>
+          <li>走行距離・燃費の記録</li>
+          <li>部品交換時期の自動通知</li>
+          <li>自賠責保険の管理</li>
+        </ul>
+      </div>
+      <p class="case-result"><b>RESULT</b>業務効率化（効果を測定中）</p>
+    </article>
   </div>
 </section>
 
